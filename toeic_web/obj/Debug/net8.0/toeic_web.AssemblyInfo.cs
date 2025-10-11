@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("toeic_web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a407ae3dd4746788541c26d977db8846f294c2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("toeic_web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("toeic_web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

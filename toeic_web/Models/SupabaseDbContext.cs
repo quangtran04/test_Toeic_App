@@ -35,6 +35,8 @@ public partial class SupabaseDbContext : DbContext
 
     public virtual DbSet<CauHoiNghe> CauHoiNghes { get; set; }
 
+    public virtual DbSet<ChuDeBaiHoc> ChuDeBaiHocs { get; set; }
+
     public virtual DbSet<DangKyLoTrinh> DangKyLoTrinhs { get; set; }
 
     public virtual DbSet<DanhGiaAi> DanhGiaAis { get; set; }
@@ -54,6 +56,8 @@ public partial class SupabaseDbContext : DbContext
     public virtual DbSet<KetQuaBaiNghe> KetQuaBaiNghes { get; set; }
 
     public virtual DbSet<KtTienDo> KtTienDos { get; set; }
+
+    public virtual DbSet<KyNangTrongTam> KyNangTrongTams { get; set; }
 
     public virtual DbSet<LichHocTap> LichHocTaps { get; set; }
 
@@ -417,6 +421,27 @@ public partial class SupabaseDbContext : DbContext
                 .HasConstraintName("cau_hoi_nghe_ma_bai_nghe_fkey");
         });
 
+        modelBuilder.Entity<ChuDeBaiHoc>(entity =>
+        {
+            entity.HasKey(e => e.Id).HasName("chu_de_bai_hoc_pkey");
+
+            entity.ToTable("chu_de_bai_hoc");
+
+            entity.Property(e => e.Id).HasColumnName("id");
+            entity.Property(e => e.MaLoTrinh)
+                .HasColumnType("character varying")
+                .HasColumnName("ma_lo_trinh");
+            entity.Property(e => e.MoTa).HasColumnName("mo_ta");
+            entity.Property(e => e.TenChuDe)
+                .HasColumnType("character varying")
+                .HasColumnName("ten_chu_de");
+
+            entity.HasOne(d => d.MaLoTrinhNavigation).WithMany(p => p.ChuDeBaiHocs)
+                .HasForeignKey(d => d.MaLoTrinh)
+                .OnDelete(DeleteBehavior.ClientSetNull)
+                .HasConstraintName("chu_de_bai_hoc_ma_lo_trinh_fkey");
+        });
+
         modelBuilder.Entity<DangKyLoTrinh>(entity =>
         {
             entity.HasKey(e => e.MaDangKy).HasName("dang_ky_lo_trinh_pkey");
@@ -726,6 +751,30 @@ public partial class SupabaseDbContext : DbContext
                 .HasForeignKey(d => d.MaNd)
                 .OnDelete(DeleteBehavior.ClientSetNull)
                 .HasConstraintName("kt_tien_do_ma_nd_fkey");
+        });
+
+        modelBuilder.Entity<KyNangTrongTam>(entity =>
+        {
+            entity.HasKey(e => e.Id).HasName("ky_nang_trong_tam_pkey");
+
+            entity.ToTable("ky_nang_trong_tam");
+
+            entity.Property(e => e.Id).HasColumnName("id");
+            entity.Property(e => e.MaLoTrinh)
+                .HasColumnType("character varying")
+                .HasColumnName("ma_lo_trinh");
+            entity.Property(e => e.MoTa).HasColumnName("mo_ta");
+            entity.Property(e => e.MucDoQuanTrong)
+                .HasColumnType("character varying")
+                .HasColumnName("muc_do_quan_trong");
+            entity.Property(e => e.TenKyNang)
+                .HasColumnType("character varying")
+                .HasColumnName("ten_ky_nang");
+
+            entity.HasOne(d => d.MaLoTrinhNavigation).WithMany(p => p.KyNangTrongTams)
+                .HasForeignKey(d => d.MaLoTrinh)
+                .OnDelete(DeleteBehavior.ClientSetNull)
+                .HasConstraintName("ky_nang_trong_tam_ma_lo_trinh_fkey");
         });
 
         modelBuilder.Entity<LichHocTap>(entity =>

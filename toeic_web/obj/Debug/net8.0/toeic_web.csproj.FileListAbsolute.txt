@@ -232,3 +232,4 @@ D:\Ki 7 - Nam 4\ProjectOne\Api-Db\toeic_web\toeic_web\obj\Debug\net8.0\refint\to
 D:\Ki 7 - Nam 4\ProjectOne\Api-Db\toeic_web\toeic_web\obj\Debug\net8.0\toeic_web.pdb
 D:\Ki 7 - Nam 4\ProjectOne\Api-Db\toeic_web\toeic_web\obj\Debug\net8.0\toeic_web.genruntimeconfig.cache
 D:\Ki 7 - Nam 4\ProjectOne\Api-Db\toeic_web\toeic_web\obj\Debug\net8.0\ref\toeic_web.dll
+D:\Ki 7 - Nam 4\ProjectOne\Api-Db\toeic_web\toeic_web\obj\Debug\net8.0\toeic_web.sourcelink.json

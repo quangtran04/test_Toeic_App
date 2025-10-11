@@ -25,7 +25,11 @@ public partial class LoTrinhCoSan
 
     public virtual ICollection<BaiHoc> BaiHocs { get; set; } = new List<BaiHoc>();
 
+    public virtual ICollection<ChuDeBaiHoc> ChuDeBaiHocs { get; set; } = new List<ChuDeBaiHoc>();
+
     public virtual ICollection<DangKyLoTrinh> DangKyLoTrinhs { get; set; } = new List<DangKyLoTrinh>();
+
+    public virtual ICollection<KyNangTrongTam> KyNangTrongTams { get; set; } = new List<KyNangTrongTam>();
 
     public virtual ICollection<LichHocTap> LichHocTaps { get; set; } = new List<LichHocTap>();
 }

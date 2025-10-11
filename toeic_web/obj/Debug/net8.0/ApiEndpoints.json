@@ -11,6 +11,70 @@
   },
   {
     "ContainingType": "toeic_web.Controllers.TestController",
+    "Method": "GetBaiDocWithQuestionsAndAnswers",
+    "RelativePath": "api/Test/bai-doc/{maBaiDoc}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maBaiDoc",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "toeic_web.Controllers.TestController",
+    "Method": "GetBaiNgheWithQuestionsAndAnswers",
+    "RelativePath": "api/Test/bai-nghe/{maBaiNghe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maBaiNghe",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "toeic_web.Controllers.TestController",
+    "Method": "GetBaiViet",
+    "RelativePath": "api/Test/bai-viet/{maBaiViet}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maBaiViet",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "toeic_web.Controllers.TestController",
+    "Method": "GetLoTrinh",
+    "RelativePath": "api/Test/lo-trinh/{maLoTrinh}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maLoTrinh",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "toeic_web.Controllers.TestController",
     "Method": "GetAllUsers",
     "RelativePath": "api/Test/users",
     "HttpMethod": "GET",
